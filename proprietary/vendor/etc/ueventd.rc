@@ -608,3 +608,5 @@ subsystem mem_buf_vm
 
 # Charger
 /sys/class/qcom-battery     night_charging            0660    system  system
+/sys/class/qcom-battery     smart_chg                0660    system  system
+/sys/class/qcom-battery     quick_charge_type        0444    system  system
